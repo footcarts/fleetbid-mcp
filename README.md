@@ -51,6 +51,13 @@ A client that only speaks stdio can reach the same server through `mcp-remote`:
 }
 ```
 
+The `Dockerfile` in this repository wraps the same relay for tools that start a container:
+
+```sh
+docker build -t fleetbid-mcp .
+docker run -i --rm fleetbid-mcp
+```
+
 You can also call it with plain HTTP:
 
 ```sh
@@ -124,6 +131,7 @@ Sold prices are the winning bid the auction site reported. They do not include t
 ## Files in this repository
 
 - `server.json`: the entry for the official MCP Registry (`co.fleetbid/fleetbid`).
+- `Dockerfile`: runs `mcp-remote` against the hosted endpoint, for stdio-only tools.
 - `glama.json`: claims the Glama listing for the maintainers.
 
 ## Contact
