@@ -1,5 +1,7 @@
 # FleetBid MCP server
 
+[![mcptry](https://mcptry.com/badge/co.fleetbid/fleetbid)](https://mcptry.com/servers/co.fleetbid/fleetbid)
+
 [FleetBid](https://fleetbid.co) is a search for government and fleet vehicle auctions. It reads open lots from public auction sites such as GovDeals, GSA Auctions, Municibid, Public Surplus, Purple Wave and J.J. Kane into one catalog, and keeps the winning bids of lots that sold. Each lot links to the auction site that runs the sale. FleetBid does not run auctions or take bids.
 
 This repository describes FleetBid's MCP server. The server is hosted by FleetBid. There is nothing to install and no key to get.
