@@ -4,6 +4,8 @@
 
 [FleetBid](https://fleetbid.co) is a search for government and fleet vehicle auctions. It reads open lots from public auction sites such as GovDeals, GSA Auctions, Municibid, Public Surplus, Purple Wave and J.J. Kane into one catalog, and keeps the winning bids of lots that sold. Each lot links to the auction site that runs the sale. FleetBid does not run auctions or take bids.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-footcarts-fleetbid-mcp-5ab2a2b8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-footcarts-fleetbid-mcp-5ab2a2b8)
+
 This repository describes FleetBid's MCP server. The server is hosted by FleetBid. There is nothing to install and no key to get.
 
 - Endpoint: `https://api.fleetbid.co/mcp`
